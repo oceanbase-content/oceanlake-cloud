@@ -36,4 +36,5 @@
   70.error-codes-and-calling-conventions.md=错误码与调用规范
 60.best-practices.md=最佳实践
 70.faq.md=常见问题 FAQ
-80.legal-agreements.md=相关协议
+80.legal-agreements=相关协议
+  10.service-level-agreement.md=OceanLake DataStudio Lite 服务等级协议
