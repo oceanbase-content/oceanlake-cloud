@@ -4,7 +4,7 @@
   20.product-announcements=产品公告
     10.product-announcements.md=产品公告
 20.product-introduction=产品简介
-  10.what-is-oceanlake-datastudio-lite.md=什么是 OceanLake DataStudio Lite
+  10.what-is-datastudio-lite.md=什么是 DataStudio Lite
   20.usage-limits.md=使用限制
   30.billing.md=计费说明
   40.terminology.md=名词解释
@@ -37,4 +37,4 @@
 60.best-practices.md=最佳实践
 70.faq.md=常见问题 FAQ
 80.legal-agreements=相关协议
-  10.service-level-agreement.md=OceanLake DataStudio Lite 服务等级协议
+  10.service-level-agreement.md=DataStudio Lite 服务等级协议
