@@ -10,7 +10,6 @@
 30.quick-start=快速入门
   10.how-to-run-a-job-quickly.md=如何快速运行任务
 40.user-guide=用户指南
-  10.log-in-and-console-navigation.md=登录与控制台导航
   20.resource-management=资源管理
     10.resource-queue-management.md=资源队列管理
     20.compute-group-management.md=计算组管理
