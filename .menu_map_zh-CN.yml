@@ -45,8 +45,6 @@
       90.cancel-oceanlake-job-instance.md=取消作业实例
       100.describe-oceanlake-job-instance-logs.md=查询作业实例日志
       110.list-oceanlake-job-versions.md=获取作业版本列表
-60.best-practices=最佳实践
-  10.best-practices.md=最佳实践
 70.faq.md=常见问题 FAQ
 80.legal-agreements=相关协议
   10.service-level-agreement.md=DataStudio Lite 服务等级协议
